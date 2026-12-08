@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Nilesh M. Parmar (PT) | Associate Professor</title>
+<meta name="description" content="Academic portfolio of Dr. Nilesh M. Parmar (PT), Associate Professor, Physiotherapy, Vadodara, India.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loading screen -->
+<div id="loader"><div class="spinner" role="status" aria-label="Loading"></div></div>
+<div id="progress" aria-hidden="true"></div>
+
+<!-- Sticky navigation -->
+<header class="nav glass">
+  <a href="#home" class="logo" aria-label="Back to top">NP</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#awards">Awards</a></li>
+    <li><a href="#development">Development</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+</header>
+
+<main>
+
+<!-- ===== HERO: photo, name, designation, typing tagline, CTAs ===== -->
+<section id="home" class="hero">
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div>
+      <p class="hero-kicker">Welcome, I am</p>
+      <h1>Dr. Nilesh M. Parmar <small>(PT)</small></h1>
+      <p class="designation">Associate Professor</p>
+      <p class="typing-line"><span id="typed"></span><span class="cursor">|</span></p>
+      <!-- Tagline drafted from CV facts: edit freely -->
+      <p class="tagline">Teaching and research in physiotherapy and community-based rehabilitation, in Vadodara, Gujarat.</p>
+      <div class="cta">
+        <a class="btn primary" id="heroCv" href="cv.pdf" download="Nilesh_Parmar_CV.pdf"><i class="fa-solid fa-download"></i> Download CV</a>
+        <a class="btn" href="#contact"><i class="fa-solid fa-envelope"></i> Get in touch</a>
+      </div>
+    </div>
+    <img id="heroPhoto" class="photo" src="profile.jpg" width="800" height="875" alt="Professional portrait of Dr. Nilesh M. Parmar">
+  </div>
+</section>
+
+<!-- ===== ABOUT: career summary, photo, animated counters ===== -->
+<section id="about">
+  <div class="container about-grid">
+    <img class="photo reveal" data-photo width="800" height="875" alt="Dr. Nilesh M. Parmar, portrait" style="max-width:320px">
+    <div class="about-text reveal">
+      <h2 class="section-title">About me</h2>
+      <p class="lead" style="margin-bottom:1rem">Career summary</p>
+      <p>Dr. Nilesh M. Parmar (PT) is an Associate Professor with a B.P.T. from Parul Institute of Physiotherapy and an MPT in Community Based Rehabilitation from Parul University.</p>
+      <p>He has over three years of academic and clinical experience at Parul Institute of Physiotherapy and Parul Sevashram Hospital, and has been involved in rehabilitation camps and community awareness activities.</p>
+      <p>Languages: English, Gujarati and Hindi.</p>
+    </div>
+  </div>
+  <div class="container stats">
+    <div class="stat glass reveal"><b class="count" data-target="3">0</b><span>Years of academic &amp; clinical experience</span></div>
+    <div class="stat glass reveal"><b class="count" data-target="7">0</b><span>Workshops attended</span></div>
+    <div class="stat glass reveal"><b class="count" data-target="6">0</b><span>Conferences attended</span></div>
+    <div class="stat glass reveal"><b class="count" data-target="4">0</b><span>Community outreach activities</span></div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION: academic records timeline ===== -->
+<section id="education">
+  <div class="container">
+    <h2 class="section-title">Education</h2>
+    <p class="lead">Academic records as listed in the CV.</p>
+    <div class="timeline" id="eduTimeline"></div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE: professional experience and internship ===== -->
+<section id="experience">
+  <div class="container">
+    <h2 class="section-title">Professional experience</h2>
+    <p class="lead">Current designation: Associate Professor.</p>
+    <div class="timeline" id="expTimeline"></div>
+  </div>
+</section>
+
+<!-- ===== RESEARCH: interests, publications, books, patents, projects, grants (placeholders) ===== -->
+<section id="research">
+  <div class="container">
+    <h2 class="section-title">Research</h2>
+    <p class="lead">The CV does not yet list research outputs. Each card below is a placeholder to replace.</p>
+    <div class="cards" id="researchCards"></div>
+  </div>
+</section>
+
+<!-- ===== AWARDS: awards, memberships, certifications ===== -->
+<section id="awards">
+  <div class="container">
+    <h2 class="section-title">Awards, memberships &amp; certifications</h2>
+    <p class="lead">Awards and registrations from the CV.</p>
+    <div class="cards" id="awardCards"></div>
+  </div>
+</section>
+
+<!-- ===== DEVELOPMENT: FDPs, workshops, conferences, outreach ===== -->
+<section id="development">
+  <div class="container">
+    <h2 class="section-title">Development &amp; outreach</h2>
+    <h3 class="sub">Faculty development programs</h3>
+    <div class="cards" id="fdpCards"></div>
+    <h3 class="sub">Workshops &amp; seminars</h3>
+    <div class="cards" id="workshopCards"></div>
+    <h3 class="sub">Conferences</h3>
+    <div class="cards" id="confCards"></div>
+    <h3 class="sub">Camps &amp; community activities</h3>
+    <div class="cards" id="outreachCards"></div>
+  </div>
+</section>
+
+<!-- ===== EXPERTISE: teaching, skills, tools, mentorship, testimonials (placeholders) ===== -->
+<section id="expertise">
+  <div class="container">
+    <h2 class="section-title">Expertise &amp; mentorship</h2>
+    <p class="lead">Teaching, skills, tools, mentorship and testimonials are not in the CV yet.</p>
+    <div class="cards" id="expertiseCards"></div>
+  </div>
+</section>
+
+<!-- ===== CONTACT: details, form, social links, map placeholder ===== -->
+<section id="contact">
+  <div class="container contact-grid">
+    <div>
+      <h2 class="section-title">Contact</h2>
+      <p class="lead" style="margin-bottom:1.5rem">Reach out for collaboration, research or academic enquiries.</p>
+      <div class="info glass">
+        <div><i class="fa-solid fa-envelope"></i><a href="mailto:nileshparmar2521992@gmail.com">nileshparmar2521992@gmail.com</a></div>
+        <div><i class="fa-solid fa-phone"></i><a href="tel:+919913589719">9913589719</a></div>
+        <div><i class="fa-solid fa-location-dot"></i><span>B-48 Lav Kush Nagari, Vadsar, GIDC Road, Makarpura, Vadodara-10</span></div>
+      </div>
+      <div class="socials">
+        <!-- Placeholders: replace "#" with your profile URLs -->
+        <a href="#" class="ph-link" title="LinkedIn (placeholder)" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" class="ph-link" title="Google Scholar (placeholder)" aria-label="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>
+        <a href="#" class="ph-link" title="ORCID (placeholder)" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>
+        <a href="#" class="ph-link" title="ResearchGate (placeholder)" aria-label="ResearchGate"><i class="fa-brands fa-researchgate"></i></a>
+        <a href="#" class="ph-link" title="GitHub (placeholder)" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" class="ph-link" title="Scopus (placeholder)" aria-label="Scopus"><i class="fa-solid fa-database"></i></a>
+        <a href="#" class="ph-link" title="YouTube (placeholder)" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" class="ph-link" title="X (placeholder)" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <div class="map-ph glass">
+        <div><i class="fa-solid fa-map-location-dot"></i>Google Maps placeholder. Paste your embed iframe here.</div>
+      </div>
+    </div>
+    <form class="glass reveal" id="contactForm" aria-label="Contact form">
+      <label for="cName">Name</label>
+      <input id="cName" type="text" required autocomplete="name">
+      <label for="cEmail">Email</label>
+      <input id="cEmail" type="email" required autocomplete="email">
+      <label for="cMsg">Message</label>
+      <textarea id="cMsg" required></textarea>
+      <button class="btn primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+      <p class="org" style="margin-top:1rem;font-size:.85rem">Opens your email app. Replace with a form service if needed.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">© <span id="yr"></span> Dr. Nilesh M. Parmar (PT). Built with HTML, CSS and vanilla JavaScript.</div>
+</footer>
+
+<!-- Floating action buttons -->
+<div class="fabs">
+  <a class="fab static" data-cv href="#" aria-label="Download CV"><i class="fa-solid fa-file-arrow-down"></i></a>
+  <button class="fab" id="fab" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+</div>
+
+<!-- Lightbox for the portrait -->
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img data-photo alt="Enlarged portrait of Dr. Nilesh M. Parmar">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
